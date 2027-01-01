@@ -57,6 +57,30 @@ for(const m in byMod)out+='\n'+m+': '+byMod[m].length+' Waren\n- '+byMod[m].join
 document.getElementById('out6').textContent=out;
 const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out],{type:'text/plain'}));a.download='verknuepfung.md';a.click()}
 </script>
+
+<div class="card"><h2>7. Post-Texte und Prüfung</h2>
+<p>Post-Texte für Discord, Facebook und Instagram mit Hashtags, plus Prüfung auf doppelte Zusatzwaren.</p>
+<button onclick="postTexts()">Post-Texte erstellen</button> <button onclick="dupCheck()">Doppelte Waren prüfen</button>
+<pre id="out7"></pre></div>
+<div class="card"><h2>8. Spezialisten-Register</h2>
+<p>Deine acht Spezialisten mit GUIDs, damit keine doppelt vergeben wird.</p>
+<pre>Tante Emma – Alte Welt: 2104701801
+Lady Evelyn von Kronenfels – Kap Trelawney: 2104701802
+Señora Amaru – Neue Welt: 2104701803
+Ling Furen – New Horizons: 2104701805
+Mama Couscous – Enbesa: 2104701807
+Ningiuq Nuka – Arktis: 2104701808
+Sayyida Layla – Orient: 2104701809
+Professor Falk – Gelehrte: 2104701810</pre></div>
+<script>
+function postTexts(){const n=document.getElementById('sname').value||'Neue Mod',r=document.getElementById('sregion').value;
+const txt='📢 '+n+' – '+r+' ist da! Version 1.8.0.0, +18 % Produktivität.\n#Anno1800 #AnnoMod #PlatonischerRebell #KapitänFlomo';
+document.getElementById('out7').textContent=txt;
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));a.download='post-texte.txt';a.click()}
+function dupCheck(){const goods=document.getElementById('sgoods').value.split('\n').filter(Boolean);
+const seen={},dups=[];goods.forEach(g=>{if(seen[g])dups.push(g);seen[g]=1});
+document.getElementById('out7').textContent=dups.length?'❌ Doppelt: '+dups.join(', '):'✅ Keine doppelten Zusatzwaren, '+goods.length+' Waren geprüft.'}
+</script>
 </main><script>
 async function read(id){const f=document.getElementById(id).files[0];return f?{name:f.name,text:await f.text()}:null}
 async function check(){const o=document.getElementById('out1');const f=await read('f1');if(!f){o.textContent='Bitte erst eine Datei auswählen.';return}
