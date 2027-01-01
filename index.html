@@ -48,7 +48,7 @@
 <details class="card"><summary><b>🚦 Ampel</b></summary>
 <p><span id="ampel" style="font-size:2em">🔴</span> <span id="ampeltext">Erst Name, Region, Waren und eigene GUID eintragen.</span></p>
 <p>Bei Grün kannst du erstellen. Rot heißt: noch was fehlt oder fremde GUID.</p>
-<p>4. Icon und Banner: Icon 128×128, Banner 16:9, KI-Bilder als KI kennzeichnen.</p><input type="file" accept="image/*"><p>✅ Bild wählen, weiter.</p><button onclick="ampelCheck()">Ampel prüfen</button></details>
+<button onclick="ampelCheck()">Ampel prüfen</button></details>
 <script>
 function ampelCheck(){const n=document.getElementById('sname').value,g=parseInt(document.getElementById('sguid').value);
 const ok=n&&g>=2104701000&&g<=2104701999;
@@ -56,17 +56,17 @@ document.getElementById('ampel').textContent=ok?'🟢':'🔴';
 document.getElementById('ampeltext').textContent=ok?'Grün: Du kannst erstellen.':'Rot: Name oder eigene GUID fehlt.'}
 </script>
 <details class="card"><summary><b>1. Mod-Datei prüfen</b></summary><p>assets.xml oder modinfo.json hier ablegen oder auswählen. Geprüft wird nur in deinem Browser, nichts wird hochgeladen.</p>
-<input type="file" id="f1" accept=".xml,.json"> <p>4. Icon und Banner: Icon 128×128, Banner 16:9, KI-Bilder als KI kennzeichnen.</p><input type="file" accept="image/*"><p>✅ Bild wählen, weiter.</p><button onclick="check()">Prüfen</button><pre id="out1">Noch nichts geprüft.</pre></details>
+<input type="file" id="f1" accept=".xml,.json"> <button onclick="check()">Prüfen</button><pre id="out1">Noch nichts geprüft.</pre></details>
 <details class="card"><summary><b>2. Zwei Mods vergleichen</b></summary><p>Zwei Dateien auswählen, Unterschiede werden gezeigt.</p>
-<input type="file" id="f2"> <input type="file" id="f3"> <p>4. Icon und Banner: Icon 128×128, Banner 16:9, KI-Bilder als KI kennzeichnen.</p><input type="file" accept="image/*"><p>✅ Bild wählen, weiter.</p><button onclick="cmp()">Vergleichen</button><pre id="out2">Noch nichts verglichen.</pre></details>
+<input type="file" id="f2"> <input type="file" id="f3"> <button onclick="cmp()">Vergleichen</button><pre id="out2">Noch nichts verglichen.</pre></details>
 <details class="card"><summary><b>3. GUID-Bereich</b></summary><p>Prüfe deine GUID: Liegt sie in deinem eigenen Bereich? Fremde GUIDs sind gesperrt.</p>
-<input id="guid" placeholder="z. B. 2104701801"> <p>4. Icon und Banner: Icon 128×128, Banner 16:9, KI-Bilder als KI kennzeichnen.</p><input type="file" accept="image/*"><p>✅ Bild wählen, weiter.</p><button onclick="guidCheck()">Prüfen</button><pre id="out3"></pre></details>
+<input id="guid" placeholder="z. B. 2104701801"> <button onclick="guidCheck()">Prüfen</button><pre id="out3"></pre></details>
 
 
 
 <details class="card"><summary><b>5. Vollständigkeit prüfen</b></summary><p>ZIP-Dateiliste einfügen, der Baukasten prüft elf Sprachen, Icon und Banner.</p>
 <textarea id="files" rows="4" style="width:100%" placeholder="Dateinamen, einer pro Zeile"></textarea>
-<p>4. Icon und Banner: Icon 128×128, Banner 16:9, KI-Bilder als KI kennzeichnen.</p><input type="file" accept="image/*"><p>✅ Bild wählen, weiter.</p><button onclick="checkComplete()">Prüfen</button><pre id="out5"></pre></details>
+<button onclick="checkComplete()">Prüfen</button><pre id="out5"></pre></details>
 <script>
 function dl(name,text){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/plain'}));a.download=name;a.click()}
 function buildSpec(){const n=document.getElementById('sname').value||'Spezialist',r=document.getElementById('sregion').value,v=document.getElementById('svendor').value,g=document.getElementById('sguid').value,goods=document.getElementById('sgoods').value.split('\n').filter(Boolean);
@@ -88,7 +88,7 @@ document.getElementById('out5').textContent=m}
 <details class="card"><summary><b>6. Mit anderen Mods und Vanilla verknüpfen</b></summary>
 <p>Warenlisten einfügen: Vanilla-Waren und Waren aus anderen Mods, eine pro Zeile, Format: Ware | Mod. Der Baukasten verknüpft sie mit dem Spezialisten und erstellt die Liste nur mit den wirklich enthaltenen Mods.</p>
 <textarea id="linkgoods" rows="6" style="width:100%" placeholder="Brot | Vanilla&#10;Kaffee | Vanilla&#10;Tempelgut | Mayan Treasures"></textarea>
-<p>4. Icon und Banner: Icon 128×128, Banner 16:9, KI-Bilder als KI kennzeichnen.</p><input type="file" accept="image/*"><p>✅ Bild wählen, weiter.</p><button onclick="linkMods()">Verknüpfen</button><pre id="out6"></pre></details>
+<button onclick="linkMods()">Verknüpfen</button><pre id="out6"></pre></details>
 <script>
 function linkMods(){const lines=document.getElementById('linkgoods').value.split('\n').filter(Boolean);
 const byMod={};lines.forEach(l=>{const [ware,mod]=l.split('|').map(s=>(s||'').trim());const m=mod||'Vanilla';(byMod[m]=byMod[m]||[]).push(ware)});
@@ -100,7 +100,7 @@ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out],{t
 
 <details class="card"><summary><b>7. Post-Texte und Prüfung</b></summary>
 <p>Post-Text selber erstellen, max 250 Zeichen, mit kleiner Eigenwerbung von PlatonischerRebell und Kapitän Flomo ist Pflicht, automatisch mit 5 passenden Hashtags. Plus Prüfung auf doppelte Zusatzwaren.</p>
-<p>4. Icon und Banner: Icon 128×128, Banner 16:9, KI-Bilder als KI kennzeichnen.</p><input type="file" accept="image/*"><p>✅ Bild wählen, weiter.</p><button onclick="postTexts()">Post-Texte erstellen</button> <p>4. Icon und Banner: Icon 128×128, Banner 16:9, KI-Bilder als KI kennzeichnen.</p><input type="file" accept="image/*"><p>✅ Bild wählen, weiter.</p><button onclick="dupCheck()">Doppelte Waren prüfen</button>
+<button onclick="postTexts()">Post-Texte erstellen</button> <button onclick="dupCheck()">Doppelte Waren prüfen</button>
 <pre id="out7"></pre></details>
 
 <script>
@@ -132,7 +132,7 @@ _buildSpec()};
 <details class="card"><summary><b>🛡️ Sicherheitscheck</b></summary>
 <p>Zum Schutz vor Fake-Accounts und Bots: Anmeldung über Discord, dazu Captcha und Authenticator, Microsoft oder Google, wo möglich. Der Baukasten soll nicht geknackt werden.</p>
 <label><input type="checkbox" id="captcha"> Cloudflare Turnstile prüft unsichtbar, kein Häkchen-Captcha</label>
-<p><p>4. Icon und Banner: Icon 128×128, Banner 16:9, KI-Bilder als KI kennzeichnen.</p><input type="file" accept="image/*"><p>✅ Bild wählen, weiter.</p><button onclick="secCheck()">Sicherheitscheck</button></p><pre id="outsec"></pre></details>
+<p><button onclick="secCheck()">Sicherheitscheck</button></p><pre id="outsec"></pre></details>
 <script>
 function secCheck(){document.getElementById('outsec').textContent=document.getElementById('captcha').checked?'✅ Sicherheitscheck bestanden.':'❌ Bitte erst bestätigen, dass du kein Roboter bist.'}
 </script>
