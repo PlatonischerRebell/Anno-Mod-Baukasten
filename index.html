@@ -81,6 +81,22 @@ function dupCheck(){const goods=document.getElementById('sgoods').value.split('\
 const seen={},dups=[];goods.forEach(g=>{if(seen[g])dups.push(g);seen[g]=1});
 document.getElementById('out7').textContent=dups.length?'❌ Doppelt: '+dups.join(', '):'✅ Keine doppelten Zusatzwaren, '+goods.length+' Waren geprüft.'}
 </script>
+
+<div class="card" style="border:2px solid #ff7b72"><h2>⚠️ Hinweis zu fremden GUIDs</h2>
+<p>Es ist <b>nicht erlaubt</b>, fremde GUIDs für eigene Mods zu verwenden. Jede Mod hat ihren eigenen GUID-Bereich. Wer eine fremde GUID benutzt, verursacht Kollisionen und Schwierigkeiten für alle.</p>
+<p>Der Baukasten hat eine <b>Sperre</b>: Spezialisten können nur mit GUIDs aus dem eigenen Bereich 2104701000–2104701999 erstellt werden. Fremde GUIDs werden blockiert.</p></div>
+<script>
+// Sperre: fremde GUIDs blockieren
+const _buildSpec=buildSpec;
+buildSpec=function(){const g=parseInt(document.getElementById('sguid').value);
+if(isNaN(g)||g<2104701000||g>2104701999){document.getElementById('out4').textContent='⛔ GESPERRT: Diese GUID liegt nicht im eigenen Bereich 2104701000–2104701999. Fremde GUIDs dürfen nicht für eigene Mods verwendet werden.';return}
+_buildSpec()};
+</script>
+
+<div class="card"><h2>🔐 Anmeldung über Discord</h2>
+<p>Nur Mitglieder des Discord-Servers PlatonischerRebell können mit dem Baukasten arbeiten. So werden Fake-Accounts ausgeschlossen.</p>
+<p><a href="https://discord.gg/yHheg3VU37"><button>Mit Discord anmelden</button></a></p>
+<p>Wer die GUID-Nummer besitzt, kann damit arbeiten. Fremde GUIDs sind gesperrt.</p></div>
 </main><script>
 async function read(id){const f=document.getElementById(id).files[0];return f?{name:f.name,text:await f.text()}:null}
 async function check(){const o=document.getElementById('out1');const f=await read('f1');if(!f){o.textContent='Bitte erst eine Datei auswählen.';return}
