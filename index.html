@@ -44,6 +44,19 @@ m+='\n'+(f.includes('icon')?'✅ Icon vorhanden.':'❌ Icon fehlt (128×128 PNG)
 m+='\n'+(f.includes('banner')?'✅ Banner vorhanden.':'❌ Banner fehlt (16:9).');
 document.getElementById('out5').textContent=m}
 </script>
+
+<div class="card"><h2>6. Mit anderen Mods und Vanilla verknüpfen</h2>
+<p>Warenlisten einfügen: Vanilla-Waren und Waren aus anderen Mods, eine pro Zeile, Format: Ware | Mod. Der Baukasten verknüpft sie mit dem Spezialisten und erstellt die Liste nur mit den wirklich enthaltenen Mods.</p>
+<textarea id="linkgoods" rows="6" style="width:100%" placeholder="Brot | Vanilla&#10;Kaffee | Vanilla&#10;Tempelgut | Mayan Treasures"></textarea>
+<button onclick="linkMods()">Verknüpfen</button><pre id="out6"></pre></div>
+<script>
+function linkMods(){const lines=document.getElementById('linkgoods').value.split('\n').filter(Boolean);
+const byMod={};lines.forEach(l=>{const [ware,mod]=l.split('|').map(s=>(s||'').trim());const m=mod||'Vanilla';(byMod[m]=byMod[m]||[]).push(ware)});
+let out='Verknüpft: '+lines.length+' Waren aus '+Object.keys(byMod).length+' Quellen\n';
+for(const m in byMod)out+='\n'+m+': '+byMod[m].length+' Waren\n- '+byMod[m].join('\n- ')+'\n';
+document.getElementById('out6').textContent=out;
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out],{type:'text/plain'}));a.download='verknuepfung.md';a.click()}
+</script>
 </main><script>
 async function read(id){const f=document.getElementById(id).files[0];return f?{name:f.name,text:await f.text()}:null}
 async function check(){const o=document.getElementById('out1');const f=await read('f1');if(!f){o.textContent='Bitte erst eine Datei auswählen.';return}
