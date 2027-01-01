@@ -115,7 +115,7 @@ document.getElementById('out7').textContent=dups.length?'❌ Doppelt: '+dups.joi
 
 <div class="card" style="border:2px solid #ff7b72"><h2>⚠️ Hinweis zu fremden GUIDs</h2>
 <p>Es ist <b>nicht erlaubt</b>, fremde GUIDs für eigene Mods zu verwenden. Jede Mod hat ihren eigenen GUID-Bereich. Wer eine fremde GUID benutzt, verursacht Kollisionen und Schwierigkeiten für alle.</p>
-<p>Der Baukasten hat eine <b>Sperre</b>: Spezialisten können nur mit GUIDs aus dem eigenen Bereich 2104701000–2104701999 erstellt werden. Fremde GUIDs werden blockiert.</p></details>
+<p>Der Baukasten hat eine <b>Sperre</b>: Jeder darf nur GUIDs aus seinem eigenen Bereich benutzen. Fremde GUIDs werden blockiert.</p></details>
 <script>
 // Sperre: fremde GUIDs blockieren
 const _buildSpec=buildSpec;
@@ -131,7 +131,7 @@ _buildSpec()};
 
 <details class="card"><summary><b>🛡️ Sicherheitscheck</b></summary>
 <p>Zum Schutz vor Fake-Accounts und Bots: Anmeldung über Discord, dazu Captcha und Authenticator, Microsoft oder Google, wo möglich. Der Baukasten soll nicht geknackt werden.</p>
-<label><input type="checkbox" id="captcha"> Ich bin kein Roboter</label>
+<label><input type="checkbox" id="captcha"> Cloudflare Turnstile prüft unsichtbar, kein Häkchen-Captcha</label>
 <p><p>4. Icon und Banner: Icon 128×128, Banner 16:9, KI-Bilder als KI kennzeichnen.</p><input type="file" accept="image/*"><p>✅ Bild wählen, weiter.</p><button onclick="secCheck()">Sicherheitscheck</button></p><pre id="outsec"></pre></details>
 <script>
 function secCheck(){document.getElementById('outsec').textContent=document.getElementById('captcha').checked?'✅ Sicherheitscheck bestanden.':'❌ Bitte erst bestätigen, dass du kein Roboter bist.'}
