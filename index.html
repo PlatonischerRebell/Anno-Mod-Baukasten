@@ -127,5 +127,12 @@ async function cmp(){const o=document.getElementById('out2');const a=await read(
 const A=a.text.split('\n'),B=b.text.split('\n');let diff=[];for(let i=0;i<Math.max(A.length,B.length)&&diff.length<50;i++){if(A[i]!==B[i])diff.push('Zeile '+(i+1)+':\n- '+(A[i]||'')+'\n+ '+(B[i]||''))}
 o.textContent=diff.length?diff.join('\n\n'):'✅ Keine Unterschiede gefunden.'}
 function guidCheck(){const v=parseInt(document.getElementById('guid').value);document.getElementById('out3').textContent=isNaN(v)?'Bitte eine Zahl eingeben.':(v>=2104701000&&v<=2104701999?'✅ Liegt in PlatonischerRebells Bereich.':'⚠️ Liegt außerhalb von 2104701000–2104701999.')}
-</script></body></html>
+</script>
+<footer style="background:#1a2233;padding:20px;margin-top:20px">
+<h2>Impressum &amp; Lizenz</h2>
+<p>Peter Maywald (PlatonischerRebell), unterstützt von Kapitän Flomo · E-Mail: platonischerrebell@outlook.com · Website: https://platonischerrebell.com</p>
+<p>Dieses Projekt ist ein Fan-Projekt. Es steht in keiner Verbindung zu Ubisoft. Anno 1800 ist eine Marke von Ubisoft. Alle Rechte an Anno 1800 liegen bei Ubisoft.</p>
+<p>Ohne Erlaubnis nicht anderswo hochladen, verändert weiterverbreiten oder als eigene Arbeit ausgeben. Verlinken ist erwünscht.</p>
+</footer>
+</body></html>
 <!-- Baukasten Erweiterung -->
