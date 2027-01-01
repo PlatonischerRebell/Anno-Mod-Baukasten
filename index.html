@@ -25,6 +25,17 @@
 <ol><li>Gebäude-Name und Bild, Icon 128×128 PNG</li><li>Baukosten und Waren eintragen</li><li>GUID nehmen</li><li>IMYA-Tweaks: Regler für Produktivität, Waren, Einwohner, Arbeitskraft, Unterhalt, Kaufpreis</li><li>Dateien erstellen, in Mods-Ordner, Spiel neu starten</li></ol></div>
 <div class="card"><h2>🗺️ Profi: neue Karte mit Bevölkerung</h2>
 <ol><li>Karte und Regionen planen</li><li>Bevölkerungsgruppe mit Bedürfnissen</li><li>Gebäude, Waren, Schiffe</li><li>Bilder: Icon 128×128, Banner 16:9</li><li>Texte in elf Sprachen</li><li>GUIDs nur aus deinem Bereich</li><li>Alles prüfen, dann testen</li></ol></div>
+
+<div class="card"><h2>🚦 Ampel</h2>
+<p><span id="ampel" style="font-size:2em">🔴</span> <span id="ampeltext">Erst Name, Region, Waren und eigene GUID eintragen.</span></p>
+<p>Bei Grün kannst du erstellen. Rot heißt: noch was fehlt oder fremde GUID.</p>
+<button onclick="ampelCheck()">Ampel prüfen</button></div>
+<script>
+function ampelCheck(){const n=document.getElementById('sname').value,g=parseInt(document.getElementById('sguid').value);
+const ok=n&&g>=2104701000&&g<=2104701999;
+document.getElementById('ampel').textContent=ok?'🟢':'🔴';
+document.getElementById('ampeltext').textContent=ok?'Grün: Du kannst erstellen.':'Rot: Name oder eigene GUID fehlt.'}
+</script>
 <div class="card"><h2>1. Mod-Datei prüfen</h2><p>assets.xml oder modinfo.json hier ablegen oder auswählen. Geprüft wird nur in deinem Browser, nichts wird hochgeladen.</p>
 <input type="file" id="f1" accept=".xml,.json"> <button onclick="check()">Prüfen</button><pre id="out1">Noch nichts geprüft.</pre></div>
 <div class="card"><h2>2. Zwei Mods vergleichen</h2><p>Zwei Dateien auswählen, Unterschiede werden gezeigt.</p>
