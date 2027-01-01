@@ -63,13 +63,7 @@ document.getElementById('ampeltext').textContent=ok?'Grün: Du kannst erstellen.
 <input id="guid" placeholder="z. B. 2104701801"> <button onclick="guidCheck()">Prüfen</button><pre id="out3"></pre></details>
 
 
-<details class="card"><summary><b>4. Spezialisten erstellen</b></summary>
-<p>Name, Region, Händler, GUID und Zusatzwaren eingeben. Der Baukasten erstellt modinfo.json und assets.xml als Download.</p>
-<input id="sname" placeholder="Name, z. B. Tante Emma"> <input id="sregion" placeholder="Region, z. B. Alte Welt">
-<input id="svendor" placeholder="Händler, z. B. Eli Bleakworth"> <input id="sguid" placeholder="GUID">
-<textarea id="sgoods" rows="4" style="width:100%" placeholder="Zusatzwaren, eine pro Zeile"></textarea>
-<button onclick="buildSpec()">Spezialisten erstellen</button> <button onclick="buildShare()">Sharing-Datei erstellen</button>
-<pre id="out4"></pre></details>
+
 <details class="card"><summary><b>5. Vollständigkeit prüfen</b></summary><p>ZIP-Dateiliste einfügen, der Baukasten prüft elf Sprachen, Icon und Banner.</p>
 <textarea id="files" rows="4" style="width:100%" placeholder="Dateinamen, einer pro Zeile"></textarea>
 <button onclick="checkComplete()">Prüfen</button><pre id="out5"></pre></details>
