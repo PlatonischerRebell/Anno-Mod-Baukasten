@@ -1,175 +1,168 @@
 <!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anno Mod Baukasten – PlatonischerRebell</title>
-<style>body{font-family:system-ui,sans-serif;background:#10141c;color:#e8ecf3;margin:0}header{background:#1a2233;padding:24px}h1{margin:0}main{max-width:900px;margin:auto;padding:20px}.card{background:#1a2233;border-radius:12px;padding:18px;margin:16px 0}button{background:#d4a017;border:0;padding:10px 16px;border-radius:8px;font-weight:700;cursor:pointer}pre{white-space:pre-wrap;background:#0b0f16;padding:12px;border-radius:8px}a{color:#ffd75e}.ok{color:#7ee787}.err{color:#ff7b72}</style></head>
-<body><header style="background:linear-gradient(135deg,#0b2a4a,#1a2233);border-bottom:3px solid #d4a017"><h1 style="font-size:2.2em">⚓ Anno Mod Baukasten</h1><p><a href="https://platonischerrebell.com/anno-1800/">📚 Wiki / Lexikon</a> · <a href="https://github.com/PlatonischerRebell/Anno-Mod-Baukasten">GitHub</a> · <a href="https://discord.gg/yHheg3VU37">Discord</a> · <a href="https://mod.io/g/anno-1800/u/platonischer-rebell">mod.io</a></p><p>Mod-Dateien prüfen, bevor das Spiel sie prüft. Von Peter Maywald (PlatonischerRebell), unterstützt von Kapitän Flomo.</p></header>
+<style>body{font-family:system-ui,sans-serif;background:#10141c;color:#e8ecf3;margin:0}header{background:linear-gradient(135deg,#0b2a4a,#1a2233);border-bottom:3px solid #d4a017;padding:24px}h1{margin:0;font-size:2.2em}main{max-width:900px;margin:auto;padding:20px}.card{background:#1a2233;border-radius:12px;padding:18px;margin:16px 0}button{background:#d4a017;border:0;padding:10px 16px;border-radius:8px;font-weight:700;cursor:pointer;margin:4px 4px 4px 0}pre{white-space:pre-wrap;background:#0b0f16;padding:12px;border-radius:8px}a{color:#ffd75e}label{display:inline-block;margin:4px 10px 4px 0}input,textarea{background:#0b0f16;color:#e8ecf3;border:1px solid #3a465e;border-radius:6px;padding:8px}footer{background:#1a2233;padding:20px;margin-top:20px}</style></head>
+<body><header><h1>⚓ Anno Mod Baukasten</h1>
+<p><a href="https://platonischerrebell.com/anno-1800/">📚 Wiki / Lexikon</a> · <a href="https://github.com/PlatonischerRebell/Anno-Mod-Baukasten">GitHub</a> · <a href="https://discord.gg/yHheg3VU37">Discord</a> · <a href="https://mod.io/g/anno-1800/u/platonischer-rebell">mod.io</a></p>
+<p>Von Peter Maywald (PlatonischerRebell), unterstützt von Kapitän Flomo.</p></header>
 <main>
 
-<details class="card"><summary><b>🇩🇪 Einfach erklärt</b></summary><p>Der Baukasten hilft dir, eigene Spezialisten für Anno 1800 zu bauen. Du trägst Name, Region und Waren ein. Der Baukasten macht die Dateien fertig. Nur deine eigenen GUIDs gehen, fremde sind gesperrt. Alles einfach, Schritt für Schritt.</p>
-<h2>🇬🇧 Simple English</h2><p>The toolbox helps you build your own specialists for Anno 1800. You enter name, region and goods. The toolbox makes the files ready. Only your own GUIDs work, foreign GUIDs are blocked. All simple, step by step.</p>
-<p><a href="https://platonischerrebell.com/anno-1800/">Wiki / Lexikon</a></p></details><details class="card" open><summary><b>🧙 Schritt für Schritt: Was möchtest du erstellen?</b></summary>
+<details class="card" open><summary><b>🇩🇪 Einfach erklärt</b></summary>
+<p>Der Baukasten hilft dir, deine eigene Mod für Anno 1800 zu bauen, Schritt für Schritt: Was möchtest du erstellen, Name geben, Funktion wählen, Icon und Banner dazu, Ampel prüfen, dann wird eine richtige ZIP erstellt zum Speichern. Teilen erst, wenn alles richtig ist.</p>
+<p>Ein Baukasten kann alles, was möglich ist: Spezialisten, Gebäude, Schiffe, Waren und Produktionsketten, Bevölkerung und Bedürfnisse, Quests, Ornamente und Schönbau, Karten und Regionen, Musik und Bilder, Texte in elf Sprachen.</p>
+<p>Nur deine eigenen GUIDs gehen, fremde sind gesperrt. KI-Bilder werden als KI gekennzeichnet, das ist Pflicht.</p>
+<h2>🇬🇧 Simple English</h2>
+<p>The toolbox helps you build your own Anno 1800 mod, step by step: choose what to create, give it a name, pick functions, add icon and banner, check the traffic light, then a real ZIP file is created to save. Share only when everything is right.</p>
+<p>Specialists, buildings, ships, goods and production chains, population and needs, quests, ornaments, maps and regions, music and pictures, texts in eleven languages. Only your own GUIDs work, foreign GUIDs are blocked. AI pictures must be labelled as AI.</p>
+<p><a href="https://platonischerrebell.com/anno-1800/">Wiki / Lexikon</a></p></details>
+
+<details class="card" open><summary><b>🧙 Schritt für Schritt: Was möchtest du erstellen?</b></summary>
 <p>1. Was möchtest du erstellen?</p>
-<label><input type="checkbox" class="wiz"> Spezialist</label>
-<label><input type="checkbox" class="wiz"> Gebäude</label>
-<label><input type="checkbox" class="wiz"> Schiff</label>
-<label><input type="checkbox" class="wiz"> Ware</label>
-<label><input type="checkbox" class="wiz"> Bevölkerung</label>
-<label><input type="checkbox" class="wiz"> Quest</label>
-<label><input type="checkbox" class="wiz"> Karte</label>
+<label><input type="checkbox" class="wiztype" value="Spezialist"> Spezialist</label>
+<label><input type="checkbox" class="wiztype" value="Gebäude"> Gebäude</label>
+<label><input type="checkbox" class="wiztype" value="Schiff"> Schiff</label>
+<label><input type="checkbox" class="wiztype" value="Ware"> Ware</label>
+<label><input type="checkbox" class="wiztype" value="Bevölkerung"> Bevölkerung</label>
+<label><input type="checkbox" class="wiztype" value="Quest"> Quest</label>
+<label><input type="checkbox" class="wiztype" value="Karte"> Karte</label>
 <p>✅ Grünes Häkchen setzen, weiter.</p>
-<p>2. Gib ihm oder ihr einen Namen:</p><input id="wizname" placeholder="Name eintragen">
+<p>2. Gib ihm oder ihr einen Namen:</p>
+<input id="wizname" placeholder="Name eintragen">
+<label>Version: <input id="wizversion" value="1.0.0.0" size="8"></label>
 <p>✅ Fertig, weiter.</p>
-<p>3. Was soll die Mod machen? Funktion wählen:</p>
-<label><input type="checkbox"> Produktivität ändern</label>
-<label><input type="checkbox"> Zusatzwaren</label>
-<label><input type="checkbox"> Einwohner ändern</label>
-<label><input type="checkbox"> Unterhalt ändern</label>
-<label><input type="checkbox"> Arbeitskraft ändern</label>
-<label><input type="checkbox"> Kaufpreis ändern</label>
-<label><input type="checkbox"> Schiffsinventar</label>
-<label><input type="checkbox"> Schiffsgeschwindigkeit</label>
-<label><input type="checkbox"> Gebäudekosten</label>
-<label><input type="checkbox"> Produktionszeit</label>
-<label><input type="checkbox"> Bedürfnisse</label>
-<label><input type="checkbox"> Schönbau / Ornamente</label>
-<p>✅ Häkchen setzen, fertig. Im Hintergrund wird gespeichert.</p>
-<p>4. Icon und Banner: Icon 128×128, Banner 16:9, KI-Bilder als KI kennzeichnen.</p><input type="file" accept="image/*"><p>✅ Bild wählen, weiter.</p><button onclick="const n=document.getElementById('wizname').value||'Meine Mod';const blob=new Blob(['Mod: '+n],{type:'application/zip'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=n+'.zip';a.click();document.getElementById('wizout').textContent='🎉 Bravo! Die Mod '+n+' wurde erstellt. ZIP zum Speichern heruntergeladen.'">Fertig</button>
+<p>3. Deine GUID und dein eigener GUID-Bereich (nur deine, fremde sind gesperrt):</p>
+<label>GUID: <input id="wizguid" placeholder="deine GUID" inputmode="numeric"></label>
+<label>Bereich von: <input id="guidfrom" placeholder="von" inputmode="numeric"></label>
+<label>bis: <input id="guidto" placeholder="bis" inputmode="numeric"></label>
+<p>✅ Fertig, weiter. Deinen Bereich findest du in der <a href="https://github.com/PlatonischerRebell/GuidRanges/tree/main/1800">offiziellen GUID-Liste</a>.</p>
+<p>4. Was soll die Mod machen? Funktion wählen:</p>
+<label><input type="checkbox" class="wizfn" value="Produktivität ändern"> Produktivität ändern</label>
+<label><input type="checkbox" class="wizfn" value="Zusatzwaren"> Zusatzwaren</label>
+<label><input type="checkbox" class="wizfn" value="Einwohner ändern"> Einwohner ändern</label>
+<label><input type="checkbox" class="wizfn" value="Unterhalt ändern"> Unterhalt ändern</label>
+<label><input type="checkbox" class="wizfn" value="Arbeitskraft ändern"> Arbeitskraft ändern</label>
+<label><input type="checkbox" class="wizfn" value="Kaufpreis ändern"> Kaufpreis ändern</label>
+<label><input type="checkbox" class="wizfn" value="Schiffsinventar"> Schiffsinventar</label>
+<label><input type="checkbox" class="wizfn" value="Schiffsgeschwindigkeit"> Schiffsgeschwindigkeit</label>
+<label><input type="checkbox" class="wizfn" value="Gebäudekosten"> Gebäudekosten</label>
+<label><input type="checkbox" class="wizfn" value="Produktionszeit"> Produktionszeit</label>
+<label><input type="checkbox" class="wizfn" value="Bedürfnisse"> Bedürfnisse</label>
+<label><input type="checkbox" class="wizfn" value="Schönbau / Ornamente"> Schönbau / Ornamente</label>
+<p>Zusatzwaren, eine pro Zeile (nur wenn nötig):</p>
+<textarea id="wizgoods" rows="4" style="width:100%" placeholder="Eine Ware pro Zeile"></textarea>
+<p>✅ Häkchen setzen, fertig.</p>
+<p>5. Icon und Banner: Icon 128×128 PNG, Banner 16:9. KI-Bilder als KI kennzeichnen.</p>
+<input type="file" id="wizimage" accept="image/*">
+<button onclick="makeImage(128,128,'icon.png')">Icon 128×128 herunterladen</button>
+<button onclick="makeImage(1920,1080,'banner.png')">Banner 16:9 herunterladen</button>
+<p>✅ Bild wählen, weiter.</p>
+<p>6. Ampel: <span id="ampel" style="font-size:2em">🔴</span> <span id="ampeltext">Erst Typ, Name, Funktion und eigene GUID eintragen.</span></p>
+<button onclick="ampelCheck()">Ampel prüfen</button>
+<button onclick="finishMod()">Fertig – ZIP erstellen</button>
 <pre id="wizout"></pre></details>
 
+<details class="card"><summary><b>🔎 Mod-Datei prüfen</b></summary>
+<p>assets.xml oder modinfo.json auswählen. Geprüft wird nur in deinem Browser, nichts wird hochgeladen.</p>
+<input type="file" id="f1" accept=".xml,.json"> <button onclick="checkFile()">Prüfen</button><pre id="out1">Noch nichts geprüft.</pre></details>
 
-
-
-
-
-
-
-
-
-
-<details class="card"><summary><b>🚦 Ampel</b></summary>
-<p><span id="ampel" style="font-size:2em">🔴</span> <span id="ampeltext">Erst Name, Region, Waren und eigene GUID eintragen.</span></p>
-<p>Bei Grün kannst du erstellen. Rot heißt: noch was fehlt oder fremde GUID.</p>
-<button onclick="ampelCheck()">Ampel prüfen</button></details>
-<script>
-function ampelCheck(){const n=document.getElementById('sname').value,g=parseInt(document.getElementById('sguid').value);
-const ok=n&&g>=2104701000&&g<=2104701999;
-document.getElementById('ampel').textContent=ok?'🟢':'🔴';
-document.getElementById('ampeltext').textContent=ok?'Grün: Du kannst erstellen.':'Rot: Name oder eigene GUID fehlt.'}
-</script>
-<details class="card"><summary><b>1. Mod-Datei prüfen</b></summary><p>assets.xml oder modinfo.json hier ablegen oder auswählen. Geprüft wird nur in deinem Browser, nichts wird hochgeladen.</p>
-<input type="file" id="f1" accept=".xml,.json"> <button onclick="check()">Prüfen</button><pre id="out1">Noch nichts geprüft.</pre></details>
-<details class="card"><summary><b>2. Zwei Mods vergleichen</b></summary><p>Zwei Dateien auswählen, Unterschiede werden gezeigt.</p>
-<input type="file" id="f2"> <input type="file" id="f3"> <button onclick="cmp()">Vergleichen</button><pre id="out2">Noch nichts verglichen.</pre></details>
-<details class="card"><summary><b>3. GUID-Bereich</b></summary><p>Prüfe deine GUID: Liegt sie in deinem eigenen Bereich? Fremde GUIDs sind gesperrt.</p>
-<input id="guid" placeholder="z. B. 2104701801"> <button onclick="guidCheck()">Prüfen</button><pre id="out3"></pre></details>
-
-
-
-<details class="card"><summary><b>5. Vollständigkeit prüfen</b></summary><p>ZIP-Dateiliste einfügen, der Baukasten prüft elf Sprachen, Icon und Banner.</p>
+<details class="card"><summary><b>📋 Vollständigkeit prüfen</b></summary>
+<p>Dateiliste deiner ZIP einfügen, eine Datei pro Zeile. Geprüft werden elf Sprachen, Icon und Banner.</p>
 <textarea id="files" rows="4" style="width:100%" placeholder="Dateinamen, einer pro Zeile"></textarea>
 <button onclick="checkComplete()">Prüfen</button><pre id="out5"></pre></details>
-<script>
-function dl(name,text){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/plain'}));a.download=name;a.click()}
-function buildSpec(){const n=document.getElementById('sname').value||'Spezialist',r=document.getElementById('sregion').value,v=document.getElementById('svendor').value,g=document.getElementById('sguid').value,goods=document.getElementById('sgoods').value.split('\n').filter(Boolean);
-const modinfo=JSON.stringify({ModID:'PlatonischerRebell-'+n.replaceAll(' ','-'),Version:'1.8.0.0',Category:{English:'Item'},ModName:{German:n+' – '+r,English:n+' – '+r},Description:{German:n+' für die Handelskammer, +18 % Produktivität und Zusatzwaren für '+goods.length+' Produkte. Bei '+v+' zu finden.'}},null,2);
-dl('modinfo.json',modinfo);
-const assets='<ModOps>\n<Item><GUID>'+g+'</GUID><Name>'+n+'</Name><Productivity>18</Productivity>'+goods.map(x=>'<ExtraGood>'+x+'</ExtraGood>').join('')+'</Item>\n</ModOps>';
-dl('assets.xml',assets);
-document.getElementById('out4').textContent='✅ '+n+' erstellt: modinfo.json und assets.xml heruntergeladen, '+goods.length+' Zusatzwaren.'}
-function buildShare(){const n=document.getElementById('sname').value||'Spezialist',r=document.getElementById('sregion').value;
-const txt='# '+n+' – '+r+'\nVersion 1.8.0.0 · +18 % Produktivität\nSprachen: Deutsch, Englisch, Französisch, Spanisch, Italienisch, Polnisch, Russisch, Chinesisch (vereinfacht), Chinesisch (traditionell/Taiwanesisch), Japanisch und Koreanisch.\nKontakt: Peter Maywald (PlatonischerRebell), unterstützt von Kapitän Flomo · https://platonischerrebell.com/anno-1800/ · platonischerrebell@outlook.com · Discord https://discord.gg/yHheg3VU37';
-dl('sharing.md',txt);document.getElementById('out4').textContent='✅ Sharing-Datei erstellt.'}
-function checkComplete(){const f=document.getElementById('files').value.toLowerCase();const langs=['german','english','french','spanish','italian','polish','russian','chinese','taiwanese','japanese','korean'];
-const missing=langs.filter(l=>!f.includes(l));let m=missing.length?'❌ Fehlende Sprachen: '+missing.join(', '):'✅ Alle elf Sprachen vorhanden.';
-m+='\n'+(f.includes('icon')?'✅ Icon vorhanden.':'❌ Icon fehlt (128×128 PNG).');
-m+='\n'+(f.includes('banner')?'✅ Banner vorhanden.':'❌ Banner fehlt (16:9).');
-document.getElementById('out5').textContent=m}
-</script>
 
-<details class="card"><summary><b>6. Mit anderen Mods und Vanilla verknüpfen</b></summary>
-<p>Warenlisten einfügen: Vanilla-Waren und Waren aus anderen Mods, eine pro Zeile, Format: Ware | Mod. Der Baukasten verknüpft sie mit dem Spezialisten und erstellt die Liste nur mit den wirklich enthaltenen Mods.</p>
-<textarea id="linkgoods" rows="6" style="width:100%" placeholder="Brot | Vanilla&#10;Kaffee | Vanilla&#10;Tempelgut | Mayan Treasures"></textarea>
+<details class="card"><summary><b>🔗 Mit anderen Mods und Vanilla verknüpfen</b></summary>
+<p>Warenlisten einfügen, eine pro Zeile, Format: Ware | Mod. Erstellt wird die Liste nur mit den wirklich enthaltenen Mods.</p>
+<textarea id="linkgoods" rows="6" style="width:100%" placeholder="Brot | Vanilla&#10;Kaffee | Vanilla"></textarea>
 <button onclick="linkMods()">Verknüpfen</button><pre id="out6"></pre></details>
-<script>
-function linkMods(){const lines=document.getElementById('linkgoods').value.split('\n').filter(Boolean);
-const byMod={};lines.forEach(l=>{const [ware,mod]=l.split('|').map(s=>(s||'').trim());const m=mod||'Vanilla';(byMod[m]=byMod[m]||[]).push(ware)});
-let out='Verknüpft: '+lines.length+' Waren aus '+Object.keys(byMod).length+' Quellen\n';
-for(const m in byMod)out+='\n'+m+': '+byMod[m].length+' Waren\n- '+byMod[m].join('\n- ')+'\n';
-document.getElementById('out6').textContent=out;
-const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out],{type:'text/plain'}));a.download='verknuepfung.md';a.click()}
-</script>
 
-<details class="card"><summary><b>7. Post-Texte und Prüfung</b></summary>
-<p>Post-Text selber erstellen, max 250 Zeichen, mit kleiner Eigenwerbung von PlatonischerRebell und Kapitän Flomo ist Pflicht, automatisch mit 5 passenden Hashtags. Plus Prüfung auf doppelte Zusatzwaren.</p>
-<button onclick="postTexts()">Post-Texte erstellen</button> <button onclick="dupCheck()">Doppelte Waren prüfen</button>
+<details class="card"><summary><b>🎛️ IMYA-Tweaks einfach erklärt</b></summary>
+<p>IMYA heißt iModYourAnno, ein Mod-Manager für Anno 1800. Damit kann jeder Spieler seine Mod selbst einstellen, mit Reglern: Produktivität, Zusatzwaren, Einwohner, Arbeitskraft, Unterhalt und Kaufpreis.</p>
+<p>So benutzt du es: Mod in den Mods-Ordner legen oder mit IMYA installieren, Spiel starten, in IMYA die Regler schieben. Die Tweaks müssen in der Mod als IMYA-Tweaks angelegt sein, sonst gibt es keine Regler.</p>
+<p><a href="https://github.com/anno-mods/iModYourAnno">iModYourAnno (IMYA) herunterladen</a>. Ein extra Mod-Loader ist bei Anno 1800 heute nicht mehr nötig, das Spiel lädt Mods selbst.</p></details>
+
+<details class="card"><summary><b>📢 Post-Text und Prüfung</b></summary>
+<p>Post-Text selber erstellen, max 250 Zeichen, mit kleiner Eigenwerbung von PlatonischerRebell und Kapitän Flomo ist Pflicht, automatisch mit 5 passenden Hashtags. Plus Prüfung auf doppelte Zusatzwaren aus Schritt 4.</p>
+<button onclick="postTexts()">Post-Text erstellen</button> <button onclick="dupCheck()">Doppelte Waren prüfen</button>
 <pre id="out7"></pre></details>
 
-<script>
-function postTexts(){const n=document.getElementById('sname').value||'Neue Mod',r=document.getElementById('sregion').value;
-const txt='📢 '+n+' – '+r+' ist da! Version eingeben, Funktion eingeben.\n#Anno1800 #AnnoMod #DeinName';
-document.getElementById('out7').textContent=txt;
-const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));a.download='post-texte.txt';a.click()}
-function dupCheck(){const goods=document.getElementById('sgoods').value.split('\n').filter(Boolean);
-const seen={},dups=[];goods.forEach(g=>{if(seen[g])dups.push(g);seen[g]=1});
-document.getElementById('out7').textContent=dups.length?'❌ Doppelt: '+dups.join(', '):'✅ Keine doppelten Zusatzwaren, '+goods.length+' Waren geprüft.'}
-</script>
+<details class="card"><summary><b>🛠️ Für Profis: Zwei Mods vergleichen</b></summary>
+<p>Zwei Dateien auswählen, Unterschiede werden gezeigt. Das gehört nach hinten, nicht an den Anfang.</p>
+<input type="file" id="f2"> <input type="file" id="f3"> <button onclick="cmp()">Vergleichen</button><pre id="out2">Noch nichts verglichen.</pre></details>
 
 <div class="card" style="border:2px solid #ff7b72"><h2>⚠️ Hinweis zu fremden GUIDs</h2>
 <p>Es ist <b>nicht erlaubt</b>, fremde GUIDs für eigene Mods zu verwenden. Jede Mod hat ihren eigenen GUID-Bereich. Wer eine fremde GUID benutzt, verursacht Kollisionen und Schwierigkeiten für alle.</p>
-<p>Der Baukasten hat eine <b>Sperre</b>: Jeder darf nur GUIDs aus seinem eigenen Bereich benutzen. Fremde GUIDs werden blockiert.</p></details>
-<script>
-// Sperre: fremde GUIDs blockieren
-const _buildSpec=buildSpec;
-buildSpec=function(){const g=parseInt(document.getElementById('sguid').value);
-if(isNaN(g)||g<2104701000||g>2104701999){document.getElementById('out4').textContent='⛔ GESPERRT: Diese GUID liegt nicht im eigenen Bereich 2104701000–2104701999. Fremde GUIDs dürfen nicht für eigene Mods verwendet werden.';return}
-_buildSpec()};
-</script>
+<p>Der Baukasten hat eine <b>Sperre</b>: Jeder darf nur GUIDs aus seinem eigenen Bereich benutzen. Fremde GUIDs werden blockiert. Die Bereiche aller Modder stehen in der <a href="https://github.com/PlatonischerRebell/GuidRanges/tree/main/1800">offiziellen GUID-Liste</a>.</p></div>
 
-<details class="card"><summary><b>🔐 Anmeldung über Discord</b></summary>
-<p>Nur Mitglieder des Discord-Servers PlatonischerRebell können mit dem Baukasten arbeiten. So werden Fake-Accounts ausgeschlossen.</p>
-<p><a href="https://discord.gg/yHheg3VU37"><button>Mit Discord anmelden</button></a></p>
-<p>Wer die GUID-Nummer besitzt, kann damit arbeiten. Fremde GUIDs sind gesperrt.</p></details>
-
-<details class="card"><summary><b>🛡️ Sicherheitscheck</b></summary>
-<p>Zum Schutz vor Fake-Accounts und Bots: Anmeldung über Discord, dazu Captcha und Authenticator, Microsoft oder Google, wo möglich. Der Baukasten soll nicht geknackt werden.</p>
-<label><input type="checkbox" id="captcha"> Cloudflare Turnstile prüft unsichtbar, kein Häkchen-Captcha</label>
-<p><button onclick="secCheck()">Sicherheitscheck</button></p><pre id="outsec"></pre></details>
-<script>
-function secCheck(){document.getElementById('outsec').textContent=document.getElementById('captcha').checked?'✅ Sicherheitscheck bestanden.':'❌ Bitte erst bestätigen, dass du kein Roboter bist.'}
-</script>
-
-<details class="card"><summary><b>📋 GUID-Bereiche der Modder</b></summary>
-<p>Nur wer eine GUID besitzt, kann darin arbeiten, sonst keiner. Die Bereiche aller Modder stehen in der offiziellen Liste:</p>
-<p><a href="https://github.com/PlatonischerRebell/GuidRanges/tree/main/1800">GUID-Bereiche ansehen</a></p>
-<p>PlatonischerRebell: 2104701000–2104701999 · davor jookeers, danach Phloup.</p></details>
-
-<details class="card"><summary><b>💬 Austausch</b></summary><p>Im Discord gibt es jetzt den Kanal <b>anno-mod-baukasten</b>, dort tauschen sich die Leute über den Baukasten aus.</p>
+<details class="card"><summary><b>💬 Austausch und Hilfe</b></summary>
+<p>Im Discord gibt es den Kanal <b>anno-mod-baukasten</b>, dort tauschen sich die Leute über den Baukasten aus. Ehrlich gesagt: Eine echte Anmeldung oder Mitgliedsprüfung über Discord ist hier noch nicht verknüpft, der Knopf ist nur die Einladung.</p>
 <p><a href="https://discord.gg/yHheg3VU37"><button>Zum Discord</button></a> <a href="https://platonischerrebell.com/anno-1800/"><button>Zur Wiki</button></a></p></details>
-</main><script>
-async function read(id){const f=document.getElementById(id).files[0];return f?{name:f.name,text:await f.text()}:null}
-async function check(){const o=document.getElementById('out1');const f=await read('f1');if(!f){o.textContent='Bitte erst eine Datei auswählen.';return}
-let msgs=[];const guids=[...f.text.matchAll(/2104\d{6}|\bGUID[^0-9]*(\d{6,})/gi)].length;
-if(f.name.endsWith('.json')){try{const j=JSON.parse(f.text);msgs.push('✅ JSON ist gültig.');msgs.push('ModID: '+(j.ModID||j.modId||'nicht gefunden'));msgs.push('Version: '+(j.Version||j.version||'nicht gefunden'))}catch(e){msgs.push('❌ JSON-Fehler: '+e.message)}}
-else{const d=new DOMParser().parseFromString(f.text,'text/xml');const err=d.querySelector('parsererror');msgs.push(err?'❌ XML-Fehler: '+err.textContent.slice(0,300):'✅ XML ist gültig.')}
-msgs.push('GUID-Treffer in der Datei: '+guids);msgs.push('Zeilen: '+f.text.split('\n').length);o.textContent=msgs.join('\n')}
-async function cmp(){const o=document.getElementById('out2');const a=await read('f2'),b=await read('f3');if(!a||!b){o.textContent='Bitte zwei Dateien auswählen.';return}
-const A=a.text.split('\n'),B=b.text.split('\n');let diff=[];for(let i=0;i<Math.max(A.length,B.length)&&diff.length<50;i++){if(A[i]!==B[i])diff.push('Zeile '+(i+1)+':\n- '+(A[i]||'')+'\n+ '+(B[i]||''))}
-o.textContent=diff.length?diff.join('\n\n'):'✅ Keine Unterschiede gefunden.'}
-function guidCheck(){const v=parseInt(document.getElementById('guid').value);document.getElementById('out3').textContent=isNaN(v)?'Bitte eine Zahl eingeben.':(v>=2104701000&&v<=2104701999?'✅ Liegt in PlatonischerRebells Bereich.':'⚠️ Liegt außerhalb von 2104701000–2104701999.')}
-</script>
 
+<details class="card"><summary><b>🛡️ Sicherheit</b></summary>
+<p>Cloudflare Turnstile ist die moderne, datenschutzfreundliche Prüfung gegen Bots, kostenlos und oft unsichtbar. Ehrlich gesagt: Turnstile ist hier noch <b>nicht aktiv</b>, es muss erst mit Cloudflare verknüpft werden (Schlüssel und Prüfung auf einem Server). Nur ein Häkchen wäre kein Captcha, darum gibt es hier keins.</p>
+<p>Der Baukasten läuft nur in deinem Browser, deine Dateien werden nicht hochgeladen.</p></details>
 
-<details class="card"><summary><b>🎛️ IMYA-Tweaks einfach erklärt</b></summary>
-<p>IMYA heißt iModYourAnno. Damit kann jeder Spieler seine Mod selbst einstellen, mit Reglern: Produktivität, Zusatzwaren, Einwohner, Arbeitskraft, Unterhalt und Kaufpreis.</p>
-<p>So benutzt du es: ZIP in den Mods-Ordner legen, Spiel starten, im Mod-Menü die Regler schieben. Der Baukasten baut die Tweaks gleich in die ZIP ein, damit sie beim Einlegen geht.</p><p><a href="https://github.com/anno-mods/iModYourAnno">iModYourAnno (IMYA)</a> · <a href="https://github.com/anno-mods/Modloader">Anno Mod Loader / Runtime</a></p></details><details class="card"><summary><b>💛 Gefällt dir der Baukasten?</b></summary>
+<details class="card"><summary><b>💛 Gefällt dir der Baukasten?</b></summary>
 <p>Wenn er dir gefällt und hilft, freuen wir uns über eine Spende von 5 € oder mehr. Der Millionär kann ruhig ein paar Cent dalassen. 😄 Dafür erweitern wir das Projekt weiter.</p>
 <p><a href="https://www.paypal.com/paypalme/petermaywald"><button>Spenden über PayPal</button></a></p></details>
+</main>
 
-
-<footer style="background:#1a2233;padding:20px;margin-top:20px">
-<h2>Impressum &amp; Lizenz</h2>
+<footer><h2>Impressum &amp; Lizenz</h2>
 <p>Peter Maywald (PlatonischerRebell), unterstützt von Kapitän Flomo · E-Mail: platonischerrebell@outlook.com · Website: https://platonischerrebell.com</p>
 <p>Dieses Projekt ist ein Fan-Projekt. Es steht in keiner Verbindung zu Ubisoft. Anno 1800 ist eine Marke von Ubisoft. Alle Rechte an Anno 1800 liegen bei Ubisoft.</p>
-<p>Ohne Erlaubnis nicht anderswo hochladen, verändert weiterverbreiten oder als eigene Arbeit ausgeben. Verlinken ist erwünscht.</p>
-</footer>
+<p>Ohne Erlaubnis nicht anderswo hochladen, verändert weiterverbreiten oder als eigene Arbeit ausgeben. Verlinken ist erwünscht.</p></footer>
+
+<script>
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function guidOk(g,from,to){g=parseInt(g);from=parseInt(from);to=parseInt(to);return !isNaN(g)&&!isNaN(from)&&!isNaN(to)&&from<=to&&g>=from&&g<=to}
+function checkedValues(cls){return Array.from(document.querySelectorAll('.'+cls+':checked')).map(x=>x.value)}
+function wizardData(){return{name:document.getElementById('wizname').value.trim(),version:document.getElementById('wizversion').value.trim()||'1.0.0.0',guid:document.getElementById('wizguid').value,from:document.getElementById('guidfrom').value,to:document.getElementById('guidto').value,types:checkedValues('wiztype'),fns:checkedValues('wizfn'),goods:document.getElementById('wizgoods').value.split('\n').map(s=>s.trim()).filter(Boolean)}}
+function wizardProblems(d){const p=[];if(!d.types.length)p.push('Typ wählen');if(!d.name)p.push('Name eintragen');if(!d.fns.length)p.push('Funktion wählen');if(!guidOk(d.guid,d.from,d.to))p.push('eigene GUID im eigenen Bereich eintragen, fremde GUIDs sind gesperrt');const seen={},dups=[];d.goods.forEach(g=>{if(seen[g])dups.push(g);seen[g]=1});if(dups.length)p.push('doppelte Zusatzwaren: '+dups.join(', '));return p}
+function ampelCheck(){const d=wizardData(),p=wizardProblems(d),ok=!p.length;document.getElementById('ampel').textContent=ok?'🟢':'🔴';document.getElementById('ampeltext').textContent=ok?'Grün: Du kannst erstellen.':'Rot: noch fehlt: '+p.join(', ')+'.';return ok}
+function postText(name,version,fns){let t='📢 '+name+' ist da! Version '+version+(fns.length?', '+fns[0]:'')+'. Gebaut mit dem Anno Mod Baukasten von PlatonischerRebell & Kapitän Flomo ⚓ #Anno1800 #AnnoMod #Anno1800Mod #Modding #PlatonischerRebell';return t.length<=250?t:t.slice(0,247)+'...'}
+const CRC_TABLE=(()=>{const t=[];for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(bytes){let c=0xFFFFFFFF;for(let i=0;i<bytes.length;i++)c=CRC_TABLE[(c^bytes[i])&255]^(c>>>8);return (c^0xFFFFFFFF)>>>0}
+function makeZip(files){const enc=new TextEncoder(),chunks=[],central=[];let offset=0;
+for(const f of files){const name=enc.encode(f.name),data=typeof f.data==='string'?enc.encode(f.data):f.data,crc=crc32(data);
+const head=new DataView(new ArrayBuffer(30));head.setUint32(0,0x04034b50,true);head.setUint16(4,20,true);head.setUint16(6,0x0800,true);head.setUint16(8,0,true);head.setUint32(14,crc,true);head.setUint32(18,data.length,true);head.setUint32(22,data.length,true);head.setUint16(26,name.length,true);
+chunks.push(new Uint8Array(head.buffer),name,data);
+const cen=new DataView(new ArrayBuffer(46));cen.setUint32(0,0x02014b50,true);cen.setUint16(4,20,true);cen.setUint16(6,20,true);cen.setUint16(8,0x0800,true);cen.setUint32(16,crc,true);cen.setUint32(20,data.length,true);cen.setUint32(24,data.length,true);cen.setUint16(28,name.length,true);cen.setUint32(42,offset,true);
+central.push(new Uint8Array(cen.buffer),name);offset+=30+name.length+data.length}
+let cenSize=0;central.forEach(c=>cenSize+=c.length);
+const end=new DataView(new ArrayBuffer(22));end.setUint32(0,0x06054b50,true);end.setUint16(8,files.length,true);end.setUint16(10,files.length,true);end.setUint32(12,cenSize,true);end.setUint32(16,offset,true);
+return new Blob([...chunks,...central,new Uint8Array(end.buffer)],{type:'application/zip'})}
+function download(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+function finishMod(){const out=document.getElementById('wizout');if(!ampelCheck()){out.textContent='🔴 Noch nicht fertig, siehe Ampel oben. Es wurde keine ZIP erstellt.';return}
+const d=wizardData(),folder='[Gameplay] '+d.name.replace(/[\\/:*?"<>|]/g,'-');
+const modinfo=JSON.stringify({ModID:d.name.replace(/\s+/g,'-'),Version:d.version,Category:{English:'Gameplay',German:'Gameplay'},ModName:{German:d.name,English:d.name},Description:{German:d.name+' ('+d.types.join(', ')+'): '+d.fns.join(', ')+'.',English:d.name+' ('+d.types.join(', ')+'): '+d.fns.join(', ')+'.'}},null,2);
+const assets='<?xml version="1.0" encoding="utf-8"?>\n<!-- Grundgeruest aus dem Anno Mod Baukasten. GUID '+esc(d.guid)+', Typ: '+esc(d.types.join(', '))+', Funktionen: '+esc(d.fns.join(', '))+'. Werte hier eintragen und vor dem Teilen im Spiel testen. -->\n<ModOps>\n</ModOps>\n';
+const readme=d.name+'\nVersion '+d.version+'\nTyp: '+d.types.join(', ')+'\nFunktionen: '+d.fns.join(', ')+'\nGUID: '+d.guid+' (eigener Bereich '+d.from+'-'+d.to+')\n'+(d.goods.length?'Zusatzwaren:\n- '+d.goods.join('\n- ')+'\n':'')+'KI-Bilder als KI kennzeichnen.\nGebaut mit dem Anno Mod Baukasten von PlatonischerRebell & Kapitän Flomo.\nVor dem Teilen im Spiel testen.\n';
+const zip=makeZip([{name:folder+'/modinfo.json',data:modinfo},{name:folder+'/data/config/export/main/asset/assets.xml',data:assets},{name:folder+'/README.txt',data:readme},{name:folder+'/post-text.txt',data:postText(d.name,d.version,d.fns)}]);
+download(zip,d.name.replace(/\s+/g,'-')+'.zip');
+out.textContent='🎉🌸 Bravo! Die Mod '+d.name+' wurde erstellt. Richtige ZIP zum Speichern heruntergeladen, mit modinfo.json, assets.xml, README und Post-Text. Bitte erst im Spiel testen, dann teilen.'}
+function makeImage(w,h,name){const f=document.getElementById('wizimage').files[0],out=document.getElementById('wizout');if(!f){out.textContent='Bitte erst ein Bild wählen.';return}
+const img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');const s=Math.max(w/img.width,h/img.height);x.drawImage(img,(w-img.width*s)/2,(h-img.height*s)/2,img.width*s,img.height*s);c.toBlob(b=>{download(b,name);out.textContent='✅ '+name+' erstellt ('+w+'×'+h+'). KI-Bilder als KI kennzeichnen.'},'image/png');URL.revokeObjectURL(img.src)};img.onerror=()=>{out.textContent='❌ Das Bild konnte nicht gelesen werden.'};img.src=URL.createObjectURL(f)}
+async function readFile(id){const f=document.getElementById(id).files[0];return f?{name:f.name,text:await f.text()}:null}
+async function checkFile(){const o=document.getElementById('out1'),f=await readFile('f1');if(!f){o.textContent='Bitte erst eine Datei auswählen.';return}
+const msgs=[];if(f.name.toLowerCase().endsWith('.json')){try{const j=JSON.parse(f.text);msgs.push('✅ JSON ist gültig.','ModID: '+(j.ModID||j.modId||'nicht gefunden'),'Version: '+(j.Version||j.version||'nicht gefunden'))}catch(e){msgs.push('❌ JSON-Fehler: '+e.message)}}
+else{const doc=new DOMParser().parseFromString(f.text,'text/xml'),err=doc.querySelector('parsererror');msgs.push(err?'❌ XML-Fehler: '+err.textContent.slice(0,300):'✅ XML ist gültig.')}
+msgs.push('Zeilen: '+f.text.split('\n').length);o.textContent=msgs.join('\n')}
+async function cmp(){const o=document.getElementById('out2'),a=await readFile('f2'),b=await readFile('f3');if(!a||!b){o.textContent='Bitte zwei Dateien auswählen.';return}
+const A=a.text.split('\n'),B=b.text.split('\n'),diff=[];for(let i=0;i<Math.max(A.length,B.length)&&diff.length<50;i++)if(A[i]!==B[i])diff.push('Zeile '+(i+1)+':\n- '+(A[i]||'')+'\n+ '+(B[i]||''));
+o.textContent=diff.length?diff.join('\n\n'):'✅ Keine Unterschiede gefunden.'}
+function checkComplete(){const f=document.getElementById('files').value.toLowerCase(),langs=['german','english','french','spanish','italian','polish','russian','chinese','taiwanese','japanese','korean'],missing=langs.filter(l=>!f.includes(l));
+let m=missing.length?'❌ Fehlende Sprachen: '+missing.join(', '):'✅ Alle elf Sprachen vorhanden.';
+m+='\n'+(f.includes('icon')?'✅ Icon vorhanden.':'❌ Icon fehlt (128×128 PNG).');
+m+='\n'+(f.includes('banner')?'✅ Banner vorhanden.':'❌ Banner fehlt (16:9).');
+document.getElementById('out5').textContent=m}
+function linkMods(){const lines=document.getElementById('linkgoods').value.split('\n').map(s=>s.trim()).filter(Boolean),byMod={};
+lines.forEach(l=>{const parts=l.split('|').map(s=>s.trim()),ware=parts[0],mod=parts[1]||'Vanilla';(byMod[mod]=byMod[mod]||[]).push(ware)});
+let out='Verknüpft: '+lines.length+' Waren aus '+Object.keys(byMod).length+' Quellen\n';
+for(const m in byMod)out+='\n'+m+': '+byMod[m].length+' Waren\n- '+byMod[m].join('\n- ')+'\n';
+document.getElementById('out6').textContent=out;download(new Blob([out],{type:'text/plain'}),'verknuepfung.md')}
+function postTexts(){const d=wizardData(),txt=postText(d.name||'Neue Mod',d.version,d.fns);
+document.getElementById('out7').textContent=txt+'\n('+txt.length+' von max 250 Zeichen)';
+download(new Blob([txt],{type:'text/plain'}),'post-text.txt')}
+function dupCheck(){const goods=document.getElementById('wizgoods').value.split('\n').map(s=>s.trim()).filter(Boolean),seen={},dups=[];
+goods.forEach(g=>{if(seen[g])dups.push(g);seen[g]=1});
+document.getElementById('out7').textContent=dups.length?'❌ Doppelt: '+dups.join(', '):'✅ Keine doppelten Zusatzwaren, '+goods.length+' Waren geprüft.'}
+</script>
 </body></html>
-<!-- Baukasten Erweiterung -->
