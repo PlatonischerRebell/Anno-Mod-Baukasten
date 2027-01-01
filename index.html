@@ -112,9 +112,6 @@ _buildSpec()};
 <p>Zum Schutz vor Fake-Accounts und Bots: Anmeldung über Discord, dazu Captcha und Authenticator, Microsoft oder Google, wo möglich. Der Baukasten soll nicht geknackt werden.</p>
 <label><input type="checkbox" id="captcha"> Ich bin kein Roboter</label>
 <p><button onclick="secCheck()">Sicherheitscheck</button></p><pre id="outsec"></pre></div>
-<div class="card"><h2>💛 Gefällt dir der Baukasten?</h2>
-<p>Wenn er dir gefällt und hilft, freuen wir uns über eine Spende von 5 € oder mehr. Der Millionär kann ruhig ein paar Cent dalassen. 😄 Dafür erweitern wir das Projekt weiter.</p>
-<p><a href="https://www.paypal.com/paypalme/petermaywald"><button>Spenden über PayPal</button></a></p></div>
 <script>
 function secCheck(){document.getElementById('outsec').textContent=document.getElementById('captcha').checked?'✅ Sicherheitscheck bestanden.':'❌ Bitte erst bestätigen, dass du kein Roboter bist.'}
 </script>
@@ -138,6 +135,9 @@ const A=a.text.split('\n'),B=b.text.split('\n');let diff=[];for(let i=0;i<Math.m
 o.textContent=diff.length?diff.join('\n\n'):'✅ Keine Unterschiede gefunden.'}
 function guidCheck(){const v=parseInt(document.getElementById('guid').value);document.getElementById('out3').textContent=isNaN(v)?'Bitte eine Zahl eingeben.':(v>=2104701000&&v<=2104701999?'✅ Liegt in PlatonischerRebells Bereich.':'⚠️ Liegt außerhalb von 2104701000–2104701999.')}
 </script>
+<div class="card"><h2>💛 Gefällt dir der Baukasten?</h2>
+<p>Wenn er dir gefällt und hilft, freuen wir uns über eine Spende von 5 € oder mehr. Der Millionär kann ruhig ein paar Cent dalassen. 😄 Dafür erweitern wir das Projekt weiter.</p>
+<p><a href="https://www.paypal.com/paypalme/petermaywald"><button>Spenden über PayPal</button></a></p></div>
 <footer style="background:#1a2233;padding:20px;margin-top:20px">
 <h2>Impressum &amp; Lizenz</h2>
 <p>Peter Maywald (PlatonischerRebell), unterstützt von Kapitän Flomo · E-Mail: platonischerrebell@outlook.com · Website: https://platonischerrebell.com</p>
