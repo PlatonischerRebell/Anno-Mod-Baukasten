@@ -16,6 +16,34 @@
 <li><a href="https://mod.io/g/anno-1800/m/mama-couscous-enbesa">Mama Couscous – Enbesa</a></li>
 <li><a href="https://mod.io/g/anno-1800/m/sayyida-layla-orient">Sayyida Layla – Orient</a></li></ul>
 <p><a href="https://platonischerrebell.com/anno-1800/">Anno 1800 – mein Lexikon</a> · <a href="https://discord.gg/yHheg3VU37">Discord</a> · <a href="https://www.twitch.tv/platonischerrebell">Twitch</a></p></div>
+
+<div class="card"><h2>4. Spezialisten erstellen</h2>
+<p>Name, Region, Händler, GUID und Zusatzwaren eingeben. Der Baukasten erstellt modinfo.json und assets.xml als Download.</p>
+<input id="sname" placeholder="Name, z. B. Tante Emma"> <input id="sregion" placeholder="Region, z. B. Alte Welt">
+<input id="svendor" placeholder="Händler, z. B. Eli Bleakworth"> <input id="sguid" placeholder="GUID">
+<textarea id="sgoods" rows="4" style="width:100%" placeholder="Zusatzwaren, eine pro Zeile"></textarea>
+<button onclick="buildSpec()">Spezialisten erstellen</button> <button onclick="buildShare()">Sharing-Datei erstellen</button>
+<pre id="out4"></pre></div>
+<div class="card"><h2>5. Vollständigkeit prüfen</h2><p>ZIP-Dateiliste einfügen, der Baukasten prüft elf Sprachen, Icon und Banner.</p>
+<textarea id="files" rows="4" style="width:100%" placeholder="Dateinamen, einer pro Zeile"></textarea>
+<button onclick="checkComplete()">Prüfen</button><pre id="out5"></pre></div>
+<script>
+function dl(name,text){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/plain'}));a.download=name;a.click()}
+function buildSpec(){const n=document.getElementById('sname').value||'Spezialist',r=document.getElementById('sregion').value,v=document.getElementById('svendor').value,g=document.getElementById('sguid').value,goods=document.getElementById('sgoods').value.split('\n').filter(Boolean);
+const modinfo=JSON.stringify({ModID:'PlatonischerRebell-'+n.replaceAll(' ','-'),Version:'1.8.0.0',Category:{English:'Item'},ModName:{German:n+' – '+r,English:n+' – '+r},Description:{German:n+' für die Handelskammer, +18 % Produktivität und Zusatzwaren für '+goods.length+' Produkte. Bei '+v+' zu finden.'}},null,2);
+dl('modinfo.json',modinfo);
+const assets='<ModOps>\n<Item><GUID>'+g+'</GUID><Name>'+n+'</Name><Productivity>18</Productivity>'+goods.map(x=>'<ExtraGood>'+x+'</ExtraGood>').join('')+'</Item>\n</ModOps>';
+dl('assets.xml',assets);
+document.getElementById('out4').textContent='✅ '+n+' erstellt: modinfo.json und assets.xml heruntergeladen, '+goods.length+' Zusatzwaren.'}
+function buildShare(){const n=document.getElementById('sname').value||'Spezialist',r=document.getElementById('sregion').value;
+const txt='# '+n+' – '+r+'\nVersion 1.8.0.0 · +18 % Produktivität\nSprachen: Deutsch, Englisch, Französisch, Spanisch, Italienisch, Polnisch, Russisch, Chinesisch (vereinfacht), Chinesisch (traditionell/Taiwanesisch), Japanisch und Koreanisch.\nKontakt: Peter Maywald (PlatonischerRebell), unterstützt von Kapitän Flomo · https://platonischerrebell.com/anno-1800/ · platonischerrebell@outlook.com · Discord https://discord.gg/yHheg3VU37';
+dl('sharing.md',txt);document.getElementById('out4').textContent='✅ Sharing-Datei erstellt.'}
+function checkComplete(){const f=document.getElementById('files').value.toLowerCase();const langs=['german','english','french','spanish','italian','polish','russian','chinese','taiwanese','japanese','korean'];
+const missing=langs.filter(l=>!f.includes(l));let m=missing.length?'❌ Fehlende Sprachen: '+missing.join(', '):'✅ Alle elf Sprachen vorhanden.';
+m+='\n'+(f.includes('icon')?'✅ Icon vorhanden.':'❌ Icon fehlt (128×128 PNG).');
+m+='\n'+(f.includes('banner')?'✅ Banner vorhanden.':'❌ Banner fehlt (16:9).');
+document.getElementById('out5').textContent=m}
+</script>
 </main><script>
 async function read(id){const f=document.getElementById(id).files[0];return f?{name:f.name,text:await f.text()}:null}
 async function check(){const o=document.getElementById('out1');const f=await read('f1');if(!f){o.textContent='Bitte erst eine Datei auswählen.';return}
@@ -28,3 +56,4 @@ const A=a.text.split('\n'),B=b.text.split('\n');let diff=[];for(let i=0;i<Math.m
 o.textContent=diff.length?diff.join('\n\n'):'✅ Keine Unterschiede gefunden.'}
 function guidCheck(){const v=parseInt(document.getElementById('guid').value);document.getElementById('out3').textContent=isNaN(v)?'Bitte eine Zahl eingeben.':(v>=2104701000&&v<=2104701999?'✅ Liegt in PlatonischerRebells Bereich.':'⚠️ Liegt außerhalb von 2104701000–2104701999.')}
 </script></body></html>
+<!-- Baukasten Erweiterung -->
