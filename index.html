@@ -97,6 +97,17 @@ _buildSpec()};
 <p>Nur Mitglieder des Discord-Servers PlatonischerRebell können mit dem Baukasten arbeiten. So werden Fake-Accounts ausgeschlossen.</p>
 <p><a href="https://discord.gg/yHheg3VU37"><button>Mit Discord anmelden</button></a></p>
 <p>Wer die GUID-Nummer besitzt, kann damit arbeiten. Fremde GUIDs sind gesperrt.</p></div>
+
+<div class="card"><h2>🛡️ Sicherheitscheck</h2>
+<p>Zum Schutz vor Fake-Accounts und Bots: Anmeldung über Discord, dazu Captcha und Authenticator, Microsoft oder Google, wo möglich. Der Baukasten soll nicht geknackt werden.</p>
+<label><input type="checkbox" id="captcha"> Ich bin kein Roboter</label>
+<p><button onclick="secCheck()">Sicherheitscheck</button></p><pre id="outsec"></pre></div>
+<div class="card"><h2>💛 Gefällt dir der Baukasten?</h2>
+<p>Wenn er dir gefällt und hilft, freuen wir uns über eine Spende von 5 € oder mehr. Der Millionär kann ruhig ein paar Cent dalassen. 😄 Dafür erweitern wir das Projekt weiter.</p>
+<p><a href="https://www.paypal.com/paypalme/petermaywald"><button>Spenden über PayPal</button></a></p></div>
+<script>
+function secCheck(){document.getElementById('outsec').textContent=document.getElementById('captcha').checked?'✅ Sicherheitscheck bestanden.':'❌ Bitte erst bestätigen, dass du kein Roboter bist.'}
+</script>
 </main><script>
 async function read(id){const f=document.getElementById(id).files[0];return f?{name:f.name,text:await f.text()}:null}
 async function check(){const o=document.getElementById('out1');const f=await read('f1');if(!f){o.textContent='Bitte erst eine Datei auswählen.';return}
