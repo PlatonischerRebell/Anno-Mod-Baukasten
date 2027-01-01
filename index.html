@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anno Mod Baukasten – PlatonischerRebell</title>
 <style>body{font-family:system-ui,sans-serif;background:#10141c;color:#e8ecf3;margin:0}header{background:#1a2233;padding:24px}h1{margin:0}main{max-width:900px;margin:auto;padding:20px}.card{background:#1a2233;border-radius:12px;padding:18px;margin:16px 0}button{background:#d4a017;border:0;padding:10px 16px;border-radius:8px;font-weight:700;cursor:pointer}pre{white-space:pre-wrap;background:#0b0f16;padding:12px;border-radius:8px}a{color:#ffd75e}.ok{color:#7ee787}.err{color:#ff7b72}</style></head>
-<body><header><h1>⚓ Anno Mod Baukasten</h1><p>Mod-Dateien prüfen, bevor das Spiel sie prüft. Von Peter Maywald (PlatonischerRebell), unterstützt von Kapitän Flomo.</p></header>
+<body><header style="background:linear-gradient(135deg,#0b2a4a,#1a2233);border-bottom:3px solid #d4a017"><h1 style="font-size:2.2em">⚓ Anno Mod Baukasten</h1><p><a href="https://platonischerrebell.com/anno-1800/">📚 Wiki / Lexikon</a> · <a href="https://github.com/PlatonischerRebell/Anno-Mod-Baukasten">GitHub</a> · <a href="https://discord.gg/yHheg3VU37">Discord</a> · <a href="https://mod.io/g/anno-1800/u/platonischer-rebell">mod.io</a></p><p>Mod-Dateien prüfen, bevor das Spiel sie prüft. Von Peter Maywald (PlatonischerRebell), unterstützt von Kapitän Flomo.</p></header>
 <main>
 <div class="card"><h2>1. Mod-Datei prüfen</h2><p>assets.xml oder modinfo.json hier ablegen oder auswählen. Geprüft wird nur in deinem Browser, nichts wird hochgeladen.</p>
 <input type="file" id="f1" accept=".xml,.json"> <button onclick="check()">Prüfen</button><pre id="out1">Noch nichts geprüft.</pre></div>
@@ -113,6 +113,9 @@ function secCheck(){document.getElementById('outsec').textContent=document.getEl
 <p>Nur wer eine GUID besitzt, kann darin arbeiten, sonst keiner. Die Bereiche aller Modder stehen in der offiziellen Liste:</p>
 <p><a href="https://github.com/PlatonischerRebell/GuidRanges/tree/main/1800">GUID-Bereiche ansehen</a></p>
 <p>PlatonischerRebell: 2104701000–2104701999 · davor jookeers, danach Phloup.</p></div>
+
+<div class="card"><h2>💬 Austausch</h2><p>Im Discord gibt es jetzt den Kanal <b>anno-mod-baukasten</b>, dort tauschen sich die Leute über den Baukasten aus.</p>
+<p><a href="https://discord.gg/yHheg3VU37"><button>Zum Discord</button></a> <a href="https://platonischerrebell.com/anno-1800/"><button>Zur Wiki</button></a></p></div>
 </main><script>
 async function read(id){const f=document.getElementById(id).files[0];return f?{name:f.name,text:await f.text()}:null}
 async function check(){const o=document.getElementById('out1');const f=await read('f1');if(!f){o.textContent='Bitte erst eine Datei auswählen.';return}
