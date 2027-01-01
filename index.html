@@ -95,16 +95,7 @@ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out],{t
 <p>Post-Texte für Discord, Facebook und Instagram mit Hashtags, plus Prüfung auf doppelte Zusatzwaren.</p>
 <button onclick="postTexts()">Post-Texte erstellen</button> <button onclick="dupCheck()">Doppelte Waren prüfen</button>
 <pre id="out7"></pre></details>
-<details class="card"><summary><b>8. Spezialisten-Register</b></summary>
-<p>Deine acht Spezialisten mit GUIDs, damit keine doppelt vergeben wird.</p>
-<pre>Tante Emma – Alte Welt: 2104701801
-Lady Evelyn von Kronenfels – Kap Trelawney: 2104701802
-Señora Amaru – Neue Welt: 2104701803
-Ling Furen – New Horizons: 2104701805
-Mama Couscous – Enbesa: 2104701807
-Ningiuq Nuka – Arktis: 2104701808
-Sayyida Layla – Orient: 2104701809
-Professor Falk – Gelehrte: 2104701810</pre></details>
+
 <script>
 function postTexts(){const n=document.getElementById('sname').value||'Neue Mod',r=document.getElementById('sregion').value;
 const txt='📢 '+n+' – '+r+' ist da! Version 1.8.0.0, +18 % Produktivität.\n#Anno1800 #AnnoMod #PlatonischerRebell #KapitänFlomo';
@@ -158,13 +149,13 @@ const A=a.text.split('\n'),B=b.text.split('\n');let diff=[];for(let i=0;i<Math.m
 o.textContent=diff.length?diff.join('\n\n'):'✅ Keine Unterschiede gefunden.'}
 function guidCheck(){const v=parseInt(document.getElementById('guid').value);document.getElementById('out3').textContent=isNaN(v)?'Bitte eine Zahl eingeben.':(v>=2104701000&&v<=2104701999?'✅ Liegt in PlatonischerRebells Bereich.':'⚠️ Liegt außerhalb von 2104701000–2104701999.')}
 </script>
-<details class="card"><summary><b>💛 Gefällt dir der Baukasten?</b></summary>
+<details class="card"><summary><b>🎛️ IMYA-Tweaks einfach erklärt</b></summary>
+<p>IMYA heißt iModYourAnno. Damit kann jeder Spieler seine Mod selbst einstellen, mit Reglern: Produktivität, Zusatzwaren, Einwohner, Arbeitskraft, Unterhalt und Kaufpreis.</p>
+<p>So benutzt du es: ZIP in den Mods-Ordner legen, Spiel starten, im Mod-Menü die Regler schieben. Der Baukasten baut die Tweaks gleich in die ZIP ein, damit sie beim Einlegen geht.</p><p><a href="https://github.com/anno-mods/iModYourAnno">iModYourAnno (IMYA)</a> · <a href="https://github.com/anno-mods/Modloader">Anno Mod Loader / Runtime</a></p></details><details class="card"><summary><b>💛 Gefällt dir der Baukasten?</b></summary>
 <p>Wenn er dir gefällt und hilft, freuen wir uns über eine Spende von 5 € oder mehr. Der Millionär kann ruhig ein paar Cent dalassen. 😄 Dafür erweitern wir das Projekt weiter.</p>
 <p><a href="https://www.paypal.com/paypalme/petermaywald"><button>Spenden über PayPal</button></a></p></details>
 
-<details class="card"><summary><b>🎛️ IMYA-Tweaks einfach erklärt</b></summary>
-<p>IMYA heißt iModYourAnno. Damit kann jeder Spieler seine Mod selbst einstellen, mit Reglern: Produktivität, Zusatzwaren, Einwohner, Arbeitskraft, Unterhalt und Kaufpreis.</p>
-<p>So benutzt du es: ZIP in den Mods-Ordner legen, Spiel starten, im Mod-Menü die Regler schieben. Der Baukasten baut die Tweaks gleich in die ZIP ein, damit sie beim Einlegen geht.</p></details>
+
 <footer style="background:#1a2233;padding:20px;margin-top:20px">
 <h2>Impressum &amp; Lizenz</h2>
 <p>Peter Maywald (PlatonischerRebell), unterstützt von Kapitän Flomo · E-Mail: platonischerrebell@outlook.com · Website: https://platonischerrebell.com</p>
