@@ -105,7 +105,7 @@ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out],{t
 
 <script>
 function postTexts(){const n=document.getElementById('sname').value||'Neue Mod',r=document.getElementById('sregion').value;
-const txt='📢 '+n+' – '+r+' ist da! Version 1.8.0.0, +18 % Produktivität.\n#Anno1800 #AnnoMod #PlatonischerRebell #KapitänFlomo';
+const txt='📢 '+n+' – '+r+' ist da! Version eingeben, Funktion eingeben.\n#Anno1800 #AnnoMod #DeinName';
 document.getElementById('out7').textContent=txt;
 const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));a.download='post-texte.txt';a.click()}
 function dupCheck(){const goods=document.getElementById('sgoods').value.split('\n').filter(Boolean);
