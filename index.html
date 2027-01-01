@@ -108,6 +108,11 @@ _buildSpec()};
 <script>
 function secCheck(){document.getElementById('outsec').textContent=document.getElementById('captcha').checked?'✅ Sicherheitscheck bestanden.':'❌ Bitte erst bestätigen, dass du kein Roboter bist.'}
 </script>
+
+<div class="card"><h2>📋 GUID-Bereiche der Modder</h2>
+<p>Nur wer eine GUID besitzt, kann darin arbeiten, sonst keiner. Die Bereiche aller Modder stehen in der offiziellen Liste:</p>
+<p><a href="https://github.com/PlatonischerRebell/GuidRanges/tree/main/1800">GUID-Bereiche ansehen</a></p>
+<p>PlatonischerRebell: 2104701000–2104701999 · davor jookeers, danach Phloup.</p></div>
 </main><script>
 async function read(id){const f=document.getElementById(id).files[0];return f?{name:f.name,text:await f.text()}:null}
 async function check(){const o=document.getElementById('out1');const f=await read('f1');if(!f){o.textContent='Bitte erst eine Datei auswählen.';return}
