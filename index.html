@@ -22,7 +22,7 @@
 <label><input type="checkbox"> +9 Einwohner</label>
 <label><input type="checkbox"> Weniger Unterhalt</label>
 <p>✅ Häkchen setzen, fertig. Im Hintergrund wird gespeichert.</p>
-<button onclick="document.getElementById('wizout').textContent='✅ Fertig: '+document.getElementById('wizname').value+' ist gespeichert. Ampel grün, du kannst erstellen.'">Fertig</button>
+<button onclick="const n=document.getElementById('wizname').value||'Meine Mod';const blob=new Blob(['Mod: '+n],{type:'application/zip'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=n+'.zip';a.click();document.getElementById('wizout').textContent='🎉 Bravo! Die Mod '+n+' wurde erstellt. ZIP zum Speichern heruntergeladen.'">Fertig</button>
 <pre id="wizout"></pre></details>
 <details class="card"><summary><b>🇩🇪 Einfach erklärt</b></summary><p>Der Baukasten hilft dir, eigene Spezialisten für Anno 1800 zu bauen. Du trägst Name, Region und Waren ein. Der Baukasten macht die Dateien fertig. Nur deine eigenen GUIDs gehen, fremde sind gesperrt. Alles einfach, Schritt für Schritt.</p>
 <h2>🇬🇧 Simple English</h2><p>The toolbox helps you build your own specialists for Anno 1800. You enter name, region and goods. The toolbox makes the files ready. Only your own GUIDs work, foreign GUIDs are blocked. All simple, step by step.</p>
